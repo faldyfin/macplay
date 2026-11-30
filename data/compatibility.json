@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T12:31:16Z",
+ "generated_at": "2026-11-30T13:33:16Z",
  "license": "CC BY-NC-SA 3.0 (includes AppleGamingWiki content: https://creativecommons.org/licenses/by-nc-sa/3.0/)",
  "sources": [
   {
@@ -609,6 +609,26 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/Alba%3A_A_Wildlife_Adventure"
   },
   {
+   "id": "agw-albion-online",
+   "title": "Albion Online",
+   "steam_appid": 761890,
+   "status": "borked",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Albion_Online",
+   "wiki_rating": "menu",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Albion_Online",
+   "anticheat_status": "Supported",
+   "anticheats": [
+    "Easy Anti-Cheat",
+    "BattlEye"
+   ],
+   "anticheat_url": "https://areweanticheatyet.com/game/albion-online"
+  },
+  {
    "id": "agw-alice-madness-returns",
    "title": "Alice: Madness Returns",
    "steam_appid": 19680,
@@ -803,6 +823,20 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/Alone_in_the_Dark_%282024%29"
   },
   {
+   "id": "agw-along-the-edge",
+   "title": "Along the Edge",
+   "steam_appid": 504390,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Along_the_Edge",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Along_the_Edge"
+  },
+  {
    "id": "agw-alto-s-adventure-remastered",
    "title": "Alto's Adventure: Remastered",
    "steam_appid": null,
@@ -821,6 +855,20 @@
    "notes": null,
    "source": "applegamingwiki",
    "source_url": "https://www.applegamingwiki.com/wiki/Alto%27s_Odyssey%3A_The_Lost_City"
+  },
+  {
+   "id": "agw-alwa-s-awakening",
+   "title": "Alwa's Awakening",
+   "steam_appid": 549260,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Alwa%27s_Awakening",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Alwa%27s_Awakening"
   },
   {
    "id": "agw-amanda-the-adventurer",
@@ -1708,6 +1756,20 @@
    "anticheat_url": "https://areweanticheatyet.com/game/astra-knights-of-veda"
   },
   {
+   "id": "agw-astral-ascent",
+   "title": "Astral Ascent",
+   "steam_appid": 1280930,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Astral_Ascent",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Astral_Ascent"
+  },
+  {
    "id": "agw-astroneer",
    "title": "Astroneer",
    "steam_appid": null,
@@ -2385,6 +2447,20 @@
    "wiki_method": "crossover",
    "wiki_reported": "2021-04-12",
    "wiki_url": "https://www.applegamingwiki.com/wiki/Bayonetta"
+  },
+  {
+   "id": "agw-beacon-pines",
+   "title": "Beacon Pines",
+   "steam_appid": 1269640,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Beacon_Pines",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Beacon_Pines"
   },
   {
    "id": "agw-beamng-drive",
@@ -3235,6 +3311,20 @@
    "anticheat_url": "https://areweanticheatyet.com/game/breachers-vr"
   },
   {
+   "id": "agw-bread-fred",
+   "title": "Bread & Fred",
+   "steam_appid": 1607680,
+   "status": "silver",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Bread_%26_Fred",
+   "wiki_rating": "playable",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Bread_%26_Fred"
+  },
+  {
    "id": "agw-breathedge",
    "title": "Breathedge",
    "steam_appid": 738520,
@@ -3367,6 +3457,20 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/Brothers%3A_A_Tale_of_Two_Sons"
   },
   {
+   "id": "agw-br-tal-legend",
+   "title": "Brütal Legend",
+   "steam_appid": 225260,
+   "status": "bronze",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Br%C3%BCtal_Legend",
+   "wiki_rating": "runs",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Br%C3%BCtal_Legend"
+  },
+  {
    "id": "agw-buckshot-roulette",
    "title": "Buckshot Roulette",
    "steam_appid": null,
@@ -3486,6 +3590,20 @@
     "XIGNCODE3"
    ],
    "anticheat_url": "https://areweanticheatyet.com/game/cabal-online"
+  },
+  {
+   "id": "agw-calico",
+   "title": "Calico",
+   "steam_appid": 1112890,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Calico",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Calico"
   },
   {
    "id": "agw-call-of-duty",
@@ -3829,6 +3947,20 @@
    "wiki_method": "crossover",
    "wiki_reported": "2021-04-12",
    "wiki_url": "https://www.applegamingwiki.com/wiki/Car_Mechanic_Simulator_2018"
+  },
+  {
+   "id": "agw-caravan-sandwitch",
+   "title": "Caravan SandWitch",
+   "steam_appid": 1582650,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Caravan_SandWitch",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Caravan_SandWitch"
   },
   {
    "id": "agw-card-of-darkness",
@@ -4181,6 +4313,20 @@
    "wiki_method": "crossover",
    "wiki_reported": "2026-05-13",
    "wiki_url": "https://www.applegamingwiki.com/wiki/Cities%3A_Skylines_II"
+  },
+  {
+   "id": "agw-citizen-sleeper",
+   "title": "Citizen Sleeper",
+   "steam_appid": 1578650,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Citizen_Sleeper",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Citizen_Sleeper"
   },
   {
    "id": "agw-city-bus-manager",
@@ -4807,7 +4953,11 @@
    "backend": "none",
    "notes": null,
    "source": "applegamingwiki",
-   "source_url": "https://www.applegamingwiki.com/wiki/Cozy_Grove"
+   "source_url": "https://www.applegamingwiki.com/wiki/Cozy_Grove",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Cozy_Grove"
   },
   {
    "id": "agw-crab-game",
@@ -5564,12 +5714,16 @@
   {
    "id": "agw-dead-island-2",
    "title": "Dead Island 2",
-   "steam_appid": null,
+   "steam_appid": 934700,
    "status": "native",
    "backend": "none",
    "notes": null,
    "source": "applegamingwiki",
-   "source_url": "https://www.applegamingwiki.com/wiki/Dead_Island_2"
+   "source_url": "https://www.applegamingwiki.com/wiki/Dead_Island_2",
+   "wiki_rating": "playable",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Dead_Island_2"
   },
   {
    "id": "agw-dead-rising",
@@ -6585,6 +6739,20 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/Doom_Eternal"
   },
   {
+   "id": "agw-doomblade",
+   "title": "Doomblade",
+   "steam_appid": 922050,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Doomblade",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Doomblade"
+  },
+  {
    "id": "agw-doomsday-vault",
    "title": "Doomsday Vault",
    "steam_appid": 1500980,
@@ -7207,6 +7375,20 @@
    "wiki_method": "wine",
    "wiki_reported": null,
    "wiki_url": "https://www.applegamingwiki.com/wiki/Easy_Delivery_Co."
+  },
+  {
+   "id": "agw-echo-generation",
+   "title": "Echo Generation",
+   "steam_appid": 1072300,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Echo_Generation",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Echo_Generation"
   },
   {
    "id": "agw-efootball-2022",
@@ -19155,6 +19337,16 @@
     "BattlEye"
    ],
    "anticheat_url": "https://areweanticheatyet.com/game/spirit-detective"
+  },
+  {
+   "id": "agw-spirited-drive",
+   "title": "Spirited Drive",
+   "steam_appid": null,
+   "status": "native",
+   "backend": "none",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Spirited_Drive"
   },
   {
    "id": "agw-split-fiction",
