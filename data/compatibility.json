@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:33:16Z",
+ "generated_at": "2026-12-07T13:16:26Z",
  "license": "CC BY-NC-SA 3.0 (includes AppleGamingWiki content: https://creativecommons.org/licenses/by-nc-sa/3.0/)",
  "sources": [
   {
@@ -5412,6 +5412,20 @@
    "anticheat_url": "https://areweanticheatyet.com/game/dark-eden-origin"
   },
   {
+   "id": "agw-dark-souls-ii",
+   "title": "Dark Souls II",
+   "steam_appid": null,
+   "status": "silver",
+   "backend": "",
+   "notes": "Runs very well using CrossOver 26.3 through NotProton with D9VK. Occasional brief stutters lasting approximately 0.5 seconds (could very well be shader compilation). Only the starting area has been tested so far. Requires the D9VK workaround described below.",
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Dark_Souls_II",
+   "wiki_rating": "playable",
+   "wiki_method": "crossover",
+   "wiki_reported": "2026-12-03",
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Dark_Souls_II"
+  },
+  {
    "id": "agw-dark-souls-ii-scholar-of-the-first-sin",
    "title": "Dark Souls II: Scholar of The First Sin",
    "steam_appid": null,
@@ -8550,6 +8564,20 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/FIFA_22"
   },
   {
+   "id": "agw-figment",
+   "title": "Figment",
+   "steam_appid": 493540,
+   "status": "borked",
+   "backend": "",
+   "notes": "Hangs at black screen upon launch.",
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Figment",
+   "wiki_rating": "unplayable",
+   "wiki_method": "crossover",
+   "wiki_reported": "2026-12-06",
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Figment"
+  },
+  {
    "id": "agw-final-fantasy-ix",
    "title": "Final Fantasy IX",
    "steam_appid": null,
@@ -8694,6 +8722,20 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/Firewatch"
   },
   {
+   "id": "agw-first-class-trouble",
+   "title": "First Class Trouble",
+   "steam_appid": 953880,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/First_Class_Trouble",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/First_Class_Trouble"
+  },
+  {
    "id": "agw-five-nights-at-freddy-s",
    "title": "Five Nights At Freddy's",
    "steam_appid": null,
@@ -8789,6 +8831,20 @@
     "AhnLab HackShield"
    ],
    "anticheat_url": "https://areweanticheatyet.com/game/florensia"
+  },
+  {
+   "id": "agw-flotsam",
+   "title": "Flotsam",
+   "steam_appid": 821250,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Flotsam",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Flotsam"
   },
   {
    "id": "agw-fort-solis",
@@ -12978,6 +13034,20 @@
     "BattlEye"
    ],
    "anticheat_url": "https://areweanticheatyet.com/game/marathon"
+  },
+  {
+   "id": "agw-mark-of-the-deep",
+   "title": "Mark of the Deep",
+   "steam_appid": 1933370,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Mark_of_the_Deep",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Mark_of_the_Deep"
   },
   {
    "id": "awacy-marvel-end-time-arena",
@@ -19008,6 +19078,20 @@
    "source_url": "https://www.applegamingwiki.com/wiki/Sonic_Unleashed"
   },
   {
+   "id": "agw-sorry-we-re-closed",
+   "title": "Sorry We're Closed",
+   "steam_appid": 1796580,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Sorry_We%27re_Closed",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Sorry_We%27re_Closed"
+  },
+  {
    "id": "awacy-sos",
    "title": "SOS",
    "steam_appid": 619080,
@@ -19849,6 +19933,20 @@
    "notes": null,
    "source": "applegamingwiki",
    "source_url": "https://www.applegamingwiki.com/wiki/Stranded_Sails_-_Explorers_of_the_Cursed_Islands"
+  },
+  {
+   "id": "agw-strange-antiquities",
+   "title": "Strange Antiquities",
+   "steam_appid": 2885870,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Strange_Antiquities",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Strange_Antiquities"
   },
   {
    "id": "agw-stray",
