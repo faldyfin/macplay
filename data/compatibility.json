@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:16:26Z",
+ "generated_at": "2026-12-14T19:06:40Z",
  "license": "CC BY-NC-SA 3.0 (includes AppleGamingWiki content: https://creativecommons.org/licenses/by-nc-sa/3.0/)",
  "sources": [
   {
@@ -8576,6 +8576,34 @@
    "wiki_method": "crossover",
    "wiki_reported": "2026-12-06",
    "wiki_url": "https://www.applegamingwiki.com/wiki/Figment"
+  },
+  {
+   "id": "agw-figment-2-creed-valley",
+   "title": "Figment 2: Creed Valley",
+   "steam_appid": 1085220,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Figment_2%3A_Creed_Valley",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Figment_2%3A_Creed_Valley"
+  },
+  {
+   "id": "agw-filament",
+   "title": "Filament",
+   "steam_appid": 1137350,
+   "status": "gold",
+   "backend": "",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Filament",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": null,
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Filament"
   },
   {
    "id": "agw-final-fantasy-ix",
@@ -18551,6 +18579,16 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/Signalis"
   },
   {
+   "id": "agw-silent-hill-rust-remaster",
+   "title": "Silent Hill Rust Remaster",
+   "steam_appid": null,
+   "status": "native",
+   "backend": "none",
+   "notes": null,
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Silent_Hill_Rust_Remaster"
+  },
+  {
    "id": "agw-silent-hill-townfall",
    "title": "Silent Hill: Townfall",
    "steam_appid": null,
@@ -21311,6 +21349,20 @@
    "wiki_url": "https://www.applegamingwiki.com/wiki/The_Forest"
   },
   {
+   "id": "agw-the-forgotten-city",
+   "title": "The Forgotten City",
+   "steam_appid": 874260,
+   "status": "gold",
+   "backend": "",
+   "notes": "Runs like a native game.",
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/The_Forgotten_City",
+   "wiki_rating": "perfect",
+   "wiki_method": "crossover",
+   "wiki_reported": "2026-12-08",
+   "wiki_url": "https://www.applegamingwiki.com/wiki/The_Forgotten_City"
+  },
+  {
    "id": "agw-the-get-out-kids",
    "title": "The Get Out Kids",
    "steam_appid": null,
@@ -23925,7 +23977,7 @@
    "steam_appid": 1407200,
    "status": "gold",
    "backend": "",
-   "notes": "Playable installing the windows version on crossover.Works better with crossover than the official mac installer.I recommend using DXVK,with d3dmetal there are issues with the tracks of the tanks.Mods also work(I tried aslain's modpack).",
+   "notes": "Playable installing the windows version on crossover.Works better with crossover than the official mac installer.I recommend using DXVK,with d3dmetal there are issues with the tracks of the tanks.Mods also work(I tried aslain's modpack). The D3DMetal track/wheel glitch can be worked around with the…",
    "source": "applegamingwiki",
    "source_url": "https://www.applegamingwiki.com/wiki/World_of_Tanks",
    "wiki_rating": "perfect",
