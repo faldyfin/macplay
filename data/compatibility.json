@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:06:40Z",
+ "generated_at": "2026-12-21T10:29:38Z",
  "license": "CC BY-NC-SA 3.0 (includes AppleGamingWiki content: https://creativecommons.org/licenses/by-nc-sa/3.0/)",
  "sources": [
   {
@@ -1933,6 +1933,20 @@
     "VAC"
    ],
    "anticheat_url": "https://areweanticheatyet.com/game/awesomenauts-the-2d-moba"
+  },
+  {
+   "id": "agw-axon-td-uprising",
+   "title": "Axon TD: Uprising",
+   "steam_appid": 2296550,
+   "status": "silver",
+   "backend": "",
+   "notes": "Works in a Sikarugir wrapper with Windows Steam, DXVK, after the three fixes below. Brief audio crackle when leaving a level.",
+   "source": "applegamingwiki",
+   "source_url": "https://www.applegamingwiki.com/wiki/Axon_TD%3A_Uprising",
+   "wiki_rating": "playable",
+   "wiki_method": "wine",
+   "wiki_reported": "2026-12-18",
+   "wiki_url": "https://www.applegamingwiki.com/wiki/Axon_TD%3A_Uprising"
   },
   {
    "id": "agw-baba-is-you",
@@ -9717,12 +9731,12 @@
    "steam_appid": null,
    "status": "gold",
    "backend": "",
-   "notes": "Engine: KegworksCX 24.0.7 with D3DMetal/GPTK.",
+   "notes": "Engine: KegworksCX 24.0.7 with D3DMetal/GPTK. Also works in Sikarugir (engine WS12WineSikarugir10.0_8, DXMT) with Windows Steam in the wrapper started with -cef-disable-gpu; with engine 11.0_1, Steam's window was black.",
    "source": "applegamingwiki",
    "source_url": "https://www.applegamingwiki.com/wiki/Grim_Dawn",
    "wiki_rating": "perfect",
    "wiki_method": "wine",
-   "wiki_reported": "2025-03-12",
+   "wiki_reported": "2026-12-18",
    "wiki_url": "https://www.applegamingwiki.com/wiki/Grim_Dawn"
   },
   {
